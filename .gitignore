@@ -1,0 +1,12 @@
+/vendor/
+.env
+.phpunit.cache/
+.phpunit.result.cache
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# Local-only internal notes and staging copies (not for the public repo)
+HANDOFF.md
+schema/
