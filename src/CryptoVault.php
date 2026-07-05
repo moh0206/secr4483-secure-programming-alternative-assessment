@@ -12,11 +12,6 @@ namespace App;
  * authentication tag to the ciphertext, so any tampering with the stored
  * blob is mathematically detectable at decrypt time.
  *
- * Wire format produced by encrypt() (before Base64):
- *
- *   [ 12-byte IV ][ 16-byte TAG ][ ciphertext ... ]
- *   \___________/ \____________/ \_______________/
- *      nonce         auth tag         payload
  *
  * The whole structure is Base64-encoded for safe transport/storage.
  */
